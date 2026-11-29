@@ -1,4 +1,4 @@
-// Firebase web configuration.
+
 // Browser/API values are designed to be public; security is enforced by Firebase Auth and Firestore rules.
 export const firebaseConfig = {
   apiKey: "AIzaSyD7XdBTLWQr_CDTwdnXsFIcX6yVupYaSAk",
