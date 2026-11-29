@@ -1,10 +1,12 @@
-// Firebase web configuration. Firebase web API keys are public identifiers, not server secrets.
-// Fill every value from Firebase Console > Project settings > Your apps > Web app.
+// Firebase web configuration.
+// Browser/API values are designed to be public; security is enforced by Firebase Auth and Firestore rules.
 export const firebaseConfig = {
-  apiKey: "PASTE_API_KEY_HERE",
+  apiKey: "AIzaSyD7XdBTLWQr_CDTwdnXsFIcX6yVupYaSAk",
   authDomain: "neon-arcode.firebaseapp.com",
+  databaseURL: "https://neon-arcode-default-rtdb.firebaseio.com",
   projectId: "neon-arcode",
   storageBucket: "neon-arcode.firebasestorage.app",
-  messagingSenderId: "PASTE_MESSAGING_SENDER_ID_HERE",
-  appId: "PASTE_APP_ID_HERE"
+  messagingSenderId: "753638364228",
+  appId: "1:753638364228:web:0925c97941013883ea1811",
+  measurementId: "G-K11SKGT063"
 };
