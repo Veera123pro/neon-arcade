@@ -1,0 +1,10 @@
+{
+  "name": "neon-arcade-functions",
+  "description": "Trusted match resolution and leaderboard updates for Neon Arcade",
+  "main": "index.js",
+  "engines": {"node": "20"},
+  "dependencies": {
+    "firebase-admin": "^12.7.0",
+    "firebase-functions": "^6.1.1"
+  }
+}
